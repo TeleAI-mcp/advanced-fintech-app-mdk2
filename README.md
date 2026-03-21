@@ -1,2 +1,3 @@
-# advanced-fintech-app-mdk2
-Automated issue comment bot repository
+# Advanced Fintech App Mdk2
+
+Automated issue comment bot repository.
